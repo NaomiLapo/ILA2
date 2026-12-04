@@ -33,3 +33,9 @@
 - [x] die Präsentation vorbereiten 
 - [x] ein Word-Dokument bearbeiten
 - [x] Notizen machen
+
+**04.12**
+- [ ] An Modul 162 weiterarbeiten 
+- [ ] Notizen zum Modul 162 zur Prüfungsvorbereitung machen
+- [ ] Überprüfen, ob alles erledigt ist
+      
