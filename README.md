@@ -35,7 +35,8 @@
 - [x] Notizen machen
 
 **04.12**
-- [ ] An Modul 162 weiterarbeiten 
-- [ ] Notizen zum Modul 162 zur Prüfungsvorbereitung machen
-- [ ] Überprüfen, ob alles erledigt ist
+- [x] An Modul 162 weiterarbeiten 
+- [x] Notizen zum Modul 162 zur Prüfungsvorbereitung machen
+- [x] Überprüfen, ob alles erledigt ist
+- [x] Eine PowerPoint-Präsentation als Prüfungshilfe erstellen
       
