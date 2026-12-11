@@ -41,9 +41,10 @@
 - [x] Eine PowerPoint-Präsentation als Prüfungshilfe erstellen
 
 **11.12**
-- [ ] Excel-Tabellenprojekt erstellen
-- [ ] Erstellen Sie ein Dokument, das Informationen zur Entwicklung der aus der Excel-Datei stammenden Daten enthält.
-- [ ] Ein Diagramm zur Entwicklung des Tourismus in der Schweiz erstellen
+- [x] Excel-Tabellenprojekt erstellen
+- [x] Erstellen Sie ein Dokument, das Informationen zur Entwicklung der aus der Excel-Datei stammenden Daten enthält.
+- [x] Ein Diagramm zur Entwicklung des Tourismus in der Schweiz erstellen
+- [x] Wissen, wie man die Spezialfilter in Excel verwendet
 
 
       
