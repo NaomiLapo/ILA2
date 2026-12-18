@@ -46,5 +46,9 @@
 - [x] Ein Diagramm zur Entwicklung des Tourismus in der Schweiz erstellen
 - [x] Wissen, wie man die Spezialfilter in Excel verwendet
 
+**13.11**
+- [ ] eine App entwickeln
+- [ ] 
+- [ ] 
 
       
