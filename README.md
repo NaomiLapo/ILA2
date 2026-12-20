@@ -47,8 +47,8 @@
 - [x] Wissen, wie man die Spezialfilter in Excel verwendet
 
 **13.11**
-- [ ] GitHub herunterladen 
-- [ ] eine App entwickeln
+- [x] GitHub herunterladen 
+- [x] eine App entwickeln
 
 
       
